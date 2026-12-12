@@ -1,0 +1,5 @@
+FILE ANALYSIS SUMMARY
+=====================
+Lines: 3
+Words: 19
+Characters: 150
